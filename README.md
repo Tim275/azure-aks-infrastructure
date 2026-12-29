@@ -1,6 +1,6 @@
 # Enterprise Multi-Tenant AKS Platform
 
-Production-ready IaC platform for multi-tenant AKS on Azure. Automated customer provisioning, GitOps with FluxCD, and OIDC-based CI/CD via GitHub Actions.
+IaC platform for multi-tenant AKS on Azure. Automated customer provisioning, GitOps with FluxCD, and OIDC-based CI/CD via GitHub Actions.
 
 The Gitops Repo to this Projekt: https://github.com/Tim275/mercury-gitops-v2
 
